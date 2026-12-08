@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://docs.devcentr.org/schemas/latest.v1.schema.json",
+  "title": "DevCentr Update Feed v1",
+  "type": "object",
+  "required": ["schema", "app", "channel", "version", "publishedAt", "artifacts"],
+  "properties": {
+    "schema": {
+      "const": "devcentr.update-feed/v1"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "channel": {
+      "type": "string",
+      "enum": ["stable", "beta", "nightly"]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^v?[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][0-9A-Za-z.-]+)?$"
+    },
+    "buildId": {
+      "type": "string"
+    },
+    "publishedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "releaseNotesUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["os", "arch", "kind", "name", "url", "sha256"],
+        "properties": {
+          "os": {
+            "type": "string",
+            "enum": ["windows", "macos", "linux"]
+          },
+          "arch": {
+            "type": "string",
+            "enum": ["x64", "arm64", "x86", "universal"]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["nsis", "msi", "zip", "portable", "dmg", "pkg", "appimage", "deb", "tar.gz", "binary"]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[A-Fa-f0-9]{64}$"
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

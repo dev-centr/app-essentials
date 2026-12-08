@@ -1,0 +1,26 @@
+catalog "file-ownership" version "1" {
+  owner "dev-centr/app-essentials" {
+    repository "https://github.com/dev-centr/app-essentials"
+    glyph config
+
+    file ".devcentr/file-ownership.sdl" {
+      scope sole
+      role "File ownership claims for app-essentials manifests, schemas, and emitted update feeds."
+    }
+
+    file "VERSION" {
+      scope sole
+      role "Canonical package SemVer string shared across polyglot manifests in app-essentials."
+    }
+
+    file "schema/latest.v1.schema.json" {
+      scope sole
+      role "JSON Schema defining the devcentr.update-feed/v1 release metadata contract."
+    }
+
+    file "latest.json" {
+      scope sole
+      role "Generated release update feed consumed by app-essentials updaters."
+    }
+  }
+}

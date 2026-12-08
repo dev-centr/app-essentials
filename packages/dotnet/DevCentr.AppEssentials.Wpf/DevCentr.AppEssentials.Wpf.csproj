@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>DevCentr.AppEssentials.Wpf</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>DevCentr</Authors>
+    <Description>Reusable WPF Updates &amp; Diagnostics Settings control backed by DevCentr.AppEssentials.Core.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/dev-centr/app-essentials</RepositoryUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DevCentr.AppEssentials.Core\DevCentr.AppEssentials.Core.csproj" />
+  </ItemGroup>
+</Project>

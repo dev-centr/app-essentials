@@ -1,0 +1,16 @@
+name: app_essentials
+description: Reusable auto-update, rotating diagnostics logger, redacted debug report/dump, external log links, and Updates & Diagnostics Settings widget for Flutter desktop and mobile apps.
+version: 0.1.0
+repository: https://github.com/dev-centr/app-essentials
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0

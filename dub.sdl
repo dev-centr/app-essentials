@@ -1,0 +1,23 @@
+name "app-essentials"
+description "Reusable auto-update, rotating diagnostics logger, redacted debug report/dump, clipboard, external log opener, and daemon handoff essentials for D"
+authors "DevCentr"
+copyright "Copyright © 2026 DevCentr"
+license "MIT"
+homepage "https://github.com/dev-centr/app-essentials"
+version "0.1.0"
+
+targetType "library"
+targetName "app-essentials"
+sourcePaths "packages/d-core/source"
+importPaths "packages/d-core/source"
+stringImportPaths "."
+
+libs "winhttp" "user32" "shell32" "advapi32" platform="windows"
+
+configuration "library" {
+    targetType "library"
+}
+
+configuration "unittest" {
+    targetType "library"
+}

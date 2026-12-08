@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>DevCentr.AppEssentials.Core</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>DevCentr</Authors>
+    <Description>Reusable auto-update, rotating diagnostics logger, redacted debug report/dump, external log opener, and channel policy core for .NET apps.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/dev-centr/app-essentials</RepositoryUrl>
+  </PropertyGroup>
+</Project>

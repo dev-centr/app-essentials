@@ -1,0 +1,9 @@
+= Changelog
+:toclevels: 3
+
+== Unreleased
+
+=== Initial multi-language App Essentials release (0.1.0)
+
+* Created canonical `schema/latest.v1.schema.json` (`devcentr.update-feed/v1`) and cross-platform `emit-update-feed.ps1` / `emit-update-feed.mjs` release asset scripts.
+* Added reusable auto-updater, channel detection, `<APP>_UPDATE_POLICY` enforcement, redacted debug report/dump exporter, clipboard helper, silent external log opener, rotating logger with startup banner, and daemon handoff helpers across D (`app-essentials`), Rust (`app-essentials` + optional `tauri` feature), TypeScript/Electron/Node (`@devcentr/app-essentials`), Flutter/Dart (`app_essentials`), .NET 9 (`DevCentr.AppEssentials.Core` + `.Wpf`), Go (`appessentials`), and Python (`devcentr-app-essentials`).

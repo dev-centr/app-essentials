@@ -1,0 +1,66 @@
+{
+  "name": "@devcentr/app-essentials",
+  "version": "0.1.0",
+  "description": "Reusable auto-update, rotating diagnostics logger, redacted debug report/dump, external log links, and daemon handoff essentials.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-centr/app-essentials.git"
+  },
+  "homepage": "https://github.com/dev-centr/app-essentials#readme",
+  "bugs": {
+    "url": "https://github.com/dev-centr/app-essentials/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./packages/ts-core/dist/index.js",
+  "types": "./packages/ts-core/dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./packages/ts-core/dist/index.d.ts",
+      "import": "./packages/ts-core/dist/index.js"
+    },
+    "./core": {
+      "types": "./packages/ts-core/dist/core.d.ts",
+      "import": "./packages/ts-core/dist/core.js"
+    },
+    "./electron": {
+      "types": "./packages/ts-core/dist/electron.d.ts",
+      "import": "./packages/ts-core/dist/electron.js"
+    },
+    "./electron/preload": {
+      "types": "./packages/ts-core/dist/electron-preload.d.ts",
+      "require": "./packages/ts-core/src/electron-preload.cjs",
+      "import": "./packages/ts-core/dist/electron-preload.js",
+      "default": "./packages/ts-core/src/electron-preload.cjs"
+    },
+    "./tauri": {
+      "types": "./packages/ts-core/dist/tauri.d.ts",
+      "import": "./packages/ts-core/dist/tauri.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "packages/ts-core/dist",
+    "packages/ts-core/src/electron-preload.cjs",
+    "schema",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepare": "tsc -p packages/ts-core/tsconfig.json",
+    "build": "tsc -p packages/ts-core/tsconfig.json",
+    "typecheck": "tsc -p packages/ts-core/tsconfig.json --noEmit",
+    "test": "tsc -p packages/ts-core/tsconfig.json && node --test packages/ts-core/dist/app-essentials.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.2"
+  }
+}

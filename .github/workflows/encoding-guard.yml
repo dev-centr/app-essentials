@@ -1,0 +1,15 @@
+# Fails CI when tracked text files contain double-encoded UTF-8 (mojibake).
+name: Encoding guard
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  encoding:
+    uses: dev-centr/agent-rules/.github/workflows/encoding-guard.yml@main
