@@ -23,6 +23,8 @@
 **/.dub/
 **/node_modules/
 **/dist/
+!packages/ts-core/dist/
+!packages/ts-core/dist/**
 **/target/
 **/bin/
 **/obj/

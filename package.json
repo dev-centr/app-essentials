@@ -54,7 +54,6 @@
     "LICENSE"
   ],
   "scripts": {
-    "prepare": "tsc -p packages/ts-core/tsconfig.json",
     "build": "tsc -p packages/ts-core/tsconfig.json",
     "typecheck": "tsc -p packages/ts-core/tsconfig.json --noEmit",
     "test": "tsc -p packages/ts-core/tsconfig.json && node --test packages/ts-core/dist/app-essentials.test.js"
