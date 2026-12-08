@@ -26,9 +26,13 @@
 **/target/
 **/bin/
 **/obj/
+**/build/
 **/.dart_tool/
 **/.pytest_cache/
 **/__pycache__/
+**/pubspec.lock
+**/pnpm-lock.yaml
+**/Cargo.lock
 *.exe
 *.dll
 *.lib
