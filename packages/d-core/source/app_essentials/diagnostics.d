@@ -6,7 +6,7 @@ import std.array : appender;
 import std.datetime.systime : Clock;
 import std.file : mkdirRecurse, write;
 import std.path : buildPath, dirName;
-import std.process : Config, pipeProcess, ProcessPipes, spawnProcess;
+import std.process : Config, pipeProcess, ProcessPipes, Redirect, spawnProcess;
 import std.string : replace;
 
 struct DebugContext
